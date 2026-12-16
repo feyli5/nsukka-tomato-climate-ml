@@ -1,0 +1,801 @@
+town,age,gender,marital_status,farm_size_ha,experience_yrs,household_size,education,cultural_barrier_score,extension_deficit_score,high_climate_adaptation
+Ede-Oballa,32,Female,Married,5.19,5,8,Primary,3.6,1.8,0
+Nsukka Town,55,Male,Divorced,7.05,5,8,Secondary,4.0,3.15,0
+Opi,57,Female,Divorced,7.91,15,2,Secondary,3.74,3.18,1
+Lejja,35,Female,Separated,6.23,25,5,Primary,4.0,3.58,1
+Lejja,54,Male,Divorced,7.36,15,5,Secondary,3.74,4.0,1
+Nsukka Town,57,Male,Married,3.1,5,5,Secondary,4.0,1.67,0
+Ede-Oballa,34,Female,Married,0.83,15,5,Primary,3.95,2.52,0
+Opi,56,Male,Married,1.43,15,2,Tertiary,2.46,2.29,1
+Ede-Oballa,35,Male,Married,1.41,5,2,Secondary,4.0,2.88,0
+Ede-Oballa,52,Male,Separated,1.3,15,8,Secondary,3.13,2.78,0
+Opi,45,Male,Divorced,3.57,5,5,Secondary,4.0,2.62,0
+Nsukka Town,42,Female,Single,5.62,5,8,Secondary,3.46,3.44,1
+Opi,38,Female,Married,5.6,5,2,Tertiary,4.0,2.05,1
+Nsukka Town,56,Male,Married,5.41,5,8,Secondary,3.07,2.09,1
+Opi,25,Female,Married,1.17,25,5,Secondary,3.79,2.1,0
+Nsukka Town,35,Male,Married,5.7,5,8,Tertiary,3.31,2.54,1
+Opi,36,Male,Married,3.5,5,8,Tertiary,4.0,1.97,1
+Ede-Oballa,53,Female,Married,1.77,5,5,Tertiary,3.69,2.74,0
+Nsukka Town,34,Female,Married,3.74,5,8,Secondary,3.96,2.66,0
+Lejja,54,Male,Separated,3.07,5,5,Primary,2.26,2.26,1
+Opi,43,Male,Married,1.07,5,8,Secondary,3.4,3.34,0
+Lejja,28,Male,Married,5.27,15,2,Secondary,3.68,2.73,1
+Ede-Oballa,23,Female,Divorced,5.18,5,5,Secondary,3.57,3.46,1
+Nsukka Town,28,Male,Married,5.73,15,5,Secondary,3.98,2.64,1
+Nsukka Town,44,Male,Separated,1.61,5,8,Secondary,3.25,2.75,1
+Opi,55,Female,Divorced,5.83,15,5,Secondary,3.48,2.4,1
+Lejja,33,Male,Married,5.62,15,8,Secondary,4.0,2.77,1
+Nsukka Town,54,Male,Divorced,1.56,5,5,Secondary,2.2,3.23,0
+Opi,28,Male,Married,5.86,5,5,Secondary,3.77,2.5,0
+Lejja,53,Male,Divorced,3.64,25,5,Secondary,3.27,3.11,1
+Lejja,52,Male,Divorced,3.52,5,8,Secondary,2.95,2.24,0
+Ede-Oballa,55,Female,Divorced,1.94,15,8,Secondary,3.64,3.26,0
+Ede-Oballa,43,Female,Married,3.53,5,2,Secondary,4.0,2.39,0
+Opi,54,Female,Married,1.41,5,8,Secondary,4.0,3.32,0
+Nsukka Town,26,Female,Divorced,1.25,5,5,Secondary,3.38,2.81,0
+Ede-Oballa,35,Male,Single,1.71,25,2,Secondary,3.93,3.76,0
+Nsukka Town,36,Male,Married,7.87,5,8,Secondary,3.93,2.02,1
+Nsukka Town,46,Female,Married,3.48,15,2,Secondary,3.4,1.81,1
+Lejja,57,Male,Married,3.89,15,5,Secondary,3.07,2.37,0
+Opi,42,Female,Divorced,2.91,5,8,Tertiary,3.1,1.87,1
+Ede-Oballa,54,Female,Single,7.48,5,5,Secondary,3.91,1.87,1
+Nsukka Town,32,Male,Married,5.49,5,8,Secondary,3.43,3.17,1
+Opi,52,Male,Married,7.28,5,8,Tertiary,2.87,2.77,1
+Lejja,33,Male,Married,4.22,15,8,Tertiary,2.52,2.46,1
+Ede-Oballa,36,Male,Married,1.48,5,8,Secondary,3.91,2.52,0
+Nsukka Town,48,Male,Married,5.38,5,8,Secondary,3.15,2.38,1
+Lejja,57,Male,Married,3.51,15,5,Tertiary,3.63,3.84,1
+Nsukka Town,46,Female,Married,4.9,15,8,Secondary,4.0,2.29,1
+Opi,28,Female,Married,5.27,5,8,Primary,2.73,1.91,1
+Nsukka Town,43,Female,Married,3.79,5,8,Primary,3.43,3.29,0
+Nsukka Town,28,Male,Married,7.31,5,2,Tertiary,3.36,2.63,1
+Ede-Oballa,58,Male,Divorced,5.25,15,8,Secondary,3.66,4.0,0
+Lejja,42,Male,Married,1.89,5,8,Secondary,4.0,2.43,0
+Lejja,35,Male,Divorced,3.9,5,5,Secondary,2.72,3.32,0
+Lejja,37,Female,Married,1.66,5,8,Secondary,3.76,3.47,0
+Ede-Oballa,35,Male,Married,5.36,15,5,Secondary,4.0,2.43,1
+Opi,57,Male,Married,1.43,15,5,Tertiary,3.35,2.29,0
+Ede-Oballa,38,Female,Married,3.26,5,8,Secondary,3.37,3.25,0
+Opi,55,Male,Married,5.2,15,5,Tertiary,3.68,3.14,1
+Opi,42,Male,Married,1.19,15,2,Tertiary,3.64,1.85,1
+Nsukka Town,44,Male,Divorced,1.31,5,2,Secondary,3.77,2.04,0
+Opi,33,Female,Divorced,5.19,15,5,Secondary,3.76,1.12,1
+Lejja,55,Female,Married,1.03,5,8,Primary,2.91,3.16,0
+Nsukka Town,36,Male,Married,3.57,45,8,Tertiary,3.99,2.6,1
+Lejja,45,Female,Married,3.57,5,8,Secondary,4.0,2.66,1
+Lejja,43,Female,Divorced,2.01,5,2,Secondary,3.55,1.67,0
+Nsukka Town,44,Female,Divorced,1.3,5,8,Tertiary,2.63,2.06,0
+Lejja,56,Male,Married,5.59,5,8,Primary,3.39,2.46,1
+Ede-Oballa,32,Male,Married,7.59,15,8,Tertiary,3.56,2.33,1
+Lejja,43,Female,Married,1.42,5,5,Primary,2.82,2.85,0
+Nsukka Town,38,Male,Married,7.72,5,2,Secondary,3.25,3.15,1
+Ede-Oballa,32,Female,Divorced,5.73,5,8,Secondary,2.67,4.0,1
+Lejja,34,Female,Divorced,5.6,25,8,Secondary,3.78,2.76,0
+Ede-Oballa,33,Male,Married,5.42,15,2,Secondary,3.54,3.5,1
+Opi,32,Female,Married,5.39,5,8,Tertiary,2.54,2.23,1
+Lejja,34,Female,Married,5.09,5,2,Secondary,3.64,1.68,1
+Lejja,35,Female,Married,3.26,5,2,Secondary,3.42,2.54,1
+Ede-Oballa,43,Male,Married,3.31,25,8,Tertiary,3.73,1.73,1
+Opi,42,Female,Married,3.16,15,8,Secondary,3.23,2.78,1
+Opi,32,Female,Separated,1.63,5,5,Primary,3.01,2.26,0
+Nsukka Town,36,Female,Married,5.86,25,8,Tertiary,3.03,1.5,1
+Lejja,38,Female,Married,1.23,5,8,Primary,3.15,3.9,0
+Ede-Oballa,43,Female,Married,3.59,15,2,Secondary,3.46,2.42,1
+Nsukka Town,34,Male,Married,1.19,5,8,Secondary,3.53,1.71,0
+Opi,25,Male,Divorced,1.41,5,8,Secondary,3.35,3.35,0
+Opi,34,Male,Married,5.29,5,8,Primary,3.22,2.3,0
+Ede-Oballa,33,Male,Divorced,5.68,5,8,Secondary,3.26,3.48,0
+Lejja,32,Male,Divorced,3.3,25,8,Secondary,4.0,2.29,0
+Nsukka Town,45,Female,Married,1.8,5,2,Primary,3.03,2.42,0
+Nsukka Town,44,Male,Married,3.43,15,5,Secondary,3.14,2.99,1
+Lejja,44,Female,Single,3.31,15,8,Secondary,4.0,3.16,0
+Nsukka Town,43,Female,Married,5.12,15,8,Secondary,3.68,3.27,1
+Nsukka Town,48,Male,Married,5.58,25,2,Secondary,2.69,2.71,1
+Lejja,36,Female,Separated,3.77,5,2,Secondary,3.91,3.11,0
+Nsukka Town,54,Female,Divorced,3.58,5,8,Tertiary,2.95,3.25,0
+Lejja,43,Male,Married,8.17,5,2,Secondary,3.95,2.9,0
+Ede-Oballa,37,Male,Married,5.93,5,2,Primary,3.33,2.68,0
+Opi,48,Female,Married,3.41,25,8,Secondary,3.21,1.83,0
+Opi,32,Female,Divorced,3.4,5,8,Secondary,4.0,3.16,1
+Ede-Oballa,48,Female,Married,1.64,5,8,Tertiary,3.76,2.8,0
+Nsukka Town,56,Female,Married,7.25,5,8,Secondary,3.99,2.5,1
+Ede-Oballa,52,Female,Divorced,3.85,5,5,Primary,3.69,3.6,0
+Nsukka Town,57,Male,Single,1.61,15,8,Secondary,3.21,1.84,0
+Ede-Oballa,42,Female,Divorced,7.58,5,5,Primary,3.79,3.84,0
+Nsukka Town,42,Male,Married,5.71,15,5,Secondary,4.0,2.76,1
+Nsukka Town,52,Female,Married,2.02,15,8,Tertiary,3.52,2.98,0
+Nsukka Town,35,Male,Separated,1.55,15,8,Secondary,4.0,2.51,0
+Opi,56,Male,Separated,1.47,5,8,Primary,3.92,1.69,0
+Lejja,44,Female,Married,5.95,15,2,Secondary,3.57,2.68,1
+Opi,32,Male,Married,1.79,5,8,Secondary,3.59,2.99,0
+Lejja,33,Female,Married,7.4,5,8,Primary,3.53,3.21,0
+Nsukka Town,57,Male,Married,7.5,15,8,Secondary,2.76,2.64,1
+Opi,29,Female,Married,3.56,15,8,Secondary,3.4,1.34,1
+Lejja,37,Female,Married,5.61,5,5,Secondary,3.57,1.77,1
+Opi,32,Male,Married,3.09,15,8,Tertiary,3.22,4.0,1
+Opi,37,Female,Divorced,1.04,5,8,Secondary,3.64,2.06,0
+Ede-Oballa,36,Male,Married,5.23,15,8,Tertiary,3.46,3.7,1
+Ede-Oballa,55,Female,Married,1.21,35,8,Secondary,3.88,2.16,1
+Ede-Oballa,24,Female,Married,1.31,5,8,Secondary,3.81,2.65,0
+Ede-Oballa,58,Female,Married,3.69,15,2,Tertiary,3.54,3.18,1
+Lejja,55,Male,Married,1.45,15,5,Primary,2.7,2.24,0
+Opi,32,Male,Married,3.56,15,8,Secondary,4.0,3.8,0
+Opi,33,Female,Married,5.13,15,8,Secondary,3.37,2.82,1
+Lejja,44,Female,Married,5.36,15,8,Secondary,3.41,3.07,1
+Nsukka Town,32,Male,Separated,5.68,5,2,Tertiary,3.26,2.6,1
+Opi,34,Male,Married,5.68,15,5,Secondary,3.18,3.2,0
+Ede-Oballa,55,Male,Separated,3.28,5,8,Tertiary,4.0,3.8,0
+Nsukka Town,58,Female,Separated,5.55,35,8,Primary,4.0,2.68,0
+Opi,52,Male,Divorced,4.16,5,2,Primary,3.69,3.89,0
+Opi,36,Male,Married,1.49,5,8,Secondary,3.39,2.37,0
+Opi,48,Female,Married,7.29,15,2,Tertiary,3.79,3.27,1
+Opi,47,Male,Married,1.45,5,8,Primary,3.49,3.09,0
+Ede-Oballa,38,Female,Divorced,1.53,5,5,Tertiary,3.35,2.08,0
+Opi,43,Male,Married,1.45,15,2,Secondary,3.64,2.91,0
+Nsukka Town,28,Female,Single,3.49,5,2,Secondary,3.21,2.77,0
+Lejja,38,Female,Married,3.07,5,8,Secondary,3.59,2.22,0
+Opi,44,Female,Divorced,3.21,5,8,Primary,3.56,3.0,0
+Ede-Oballa,35,Male,Married,5.46,5,8,Tertiary,3.78,2.87,1
+Lejja,35,Female,Married,3.45,5,5,Secondary,3.11,2.72,1
+Lejja,55,Female,Married,3.33,5,5,Secondary,3.84,2.73,1
+Nsukka Town,54,Male,Married,3.45,5,5,Secondary,2.95,2.71,0
+Ede-Oballa,48,Male,Married,5.52,5,8,Secondary,3.14,2.53,1
+Lejja,58,Male,Married,1.77,5,5,Secondary,3.16,2.86,0
+Lejja,54,Female,Married,1.47,15,8,Tertiary,2.86,2.35,1
+Nsukka Town,37,Female,Married,3.62,15,8,Secondary,4.0,4.0,0
+Nsukka Town,34,Female,Married,5.34,5,8,Secondary,2.92,1.85,1
+Ede-Oballa,37,Female,Single,5.67,5,5,Secondary,3.07,2.39,1
+Ede-Oballa,36,Female,Married,5.61,15,8,Secondary,4.0,2.44,1
+Nsukka Town,55,Male,Married,5.76,15,5,Secondary,3.14,4.0,1
+Ede-Oballa,32,Male,Married,3.71,5,2,Secondary,3.35,1.91,1
+Nsukka Town,36,Female,Married,1.68,5,8,Secondary,2.89,3.05,0
+Lejja,34,Male,Married,1.47,5,8,Secondary,3.91,2.93,0
+Nsukka Town,33,Female,Married,1.57,15,8,Tertiary,3.92,2.99,1
+Lejja,53,Female,Single,3.82,25,2,Tertiary,3.86,3.57,1
+Lejja,29,Male,Married,3.3,25,8,Tertiary,3.75,3.56,1
+Opi,32,Female,Divorced,3.31,5,8,Secondary,3.49,2.48,0
+Ede-Oballa,37,Male,Married,5.55,5,5,Secondary,3.16,2.9,1
+Opi,48,Female,Married,3.62,5,8,Secondary,3.0,1.56,1
+Opi,42,Female,Married,5.25,5,5,Secondary,4.0,2.83,0
+Nsukka Town,46,Female,Married,5.48,5,8,Secondary,3.87,2.25,1
+Nsukka Town,36,Male,Married,3.47,15,8,Primary,3.07,2.65,0
+Opi,34,Male,Divorced,2.84,5,8,Tertiary,3.47,1.67,1
+Lejja,56,Male,Divorced,5.43,25,8,Tertiary,3.28,3.03,1
+Lejja,44,Male,Married,5.45,5,5,Secondary,2.83,1.67,1
+Lejja,45,Male,Married,3.45,5,8,Secondary,3.55,2.87,0
+Nsukka Town,45,Male,Married,3.92,15,8,Secondary,3.22,1.97,1
+Lejja,57,Female,Married,5.14,15,2,Secondary,2.93,2.22,1
+Ede-Oballa,27,Male,Married,5.25,5,2,Tertiary,2.64,3.52,1
+Lejja,34,Male,Married,0.72,15,8,Tertiary,2.59,3.15,1
+Ede-Oballa,48,Female,Single,3.36,5,8,Secondary,3.25,3.52,0
+Ede-Oballa,37,Female,Married,7.38,5,8,Secondary,3.4,3.78,1
+Ede-Oballa,58,Female,Married,1.35,5,8,Secondary,2.97,2.27,0
+Nsukka Town,47,Female,Divorced,5.83,5,8,Primary,3.81,3.74,0
+Opi,54,Female,Divorced,1.76,15,5,Secondary,3.41,1.82,1
+Opi,57,Female,Married,3.52,5,5,Primary,3.77,3.25,0
+Lejja,44,Male,Married,3.39,15,8,Primary,3.35,2.45,0
+Opi,53,Female,Divorced,1.81,15,8,Secondary,3.02,2.17,1
+Ede-Oballa,45,Male,Divorced,7.49,5,8,Primary,3.51,3.17,0
+Nsukka Town,58,Male,Married,3.25,5,8,Secondary,2.76,3.38,0
+Opi,35,Male,Separated,6.99,5,8,Primary,3.75,3.36,1
+Nsukka Town,44,Male,Married,3.37,15,8,Tertiary,2.93,2.91,0
+Ede-Oballa,45,Female,Divorced,5.73,15,8,Secondary,3.96,2.86,1
+Lejja,34,Male,Married,8.18,15,2,Primary,3.26,3.11,0
+Opi,36,Male,Married,5.52,5,8,Primary,4.0,2.97,0
+Lejja,54,Male,Married,1.27,5,8,Secondary,2.83,3.12,0
+Lejja,45,Female,Married,5.14,5,2,Secondary,3.08,2.9,1
+Ede-Oballa,34,Male,Married,3.67,5,8,Secondary,3.66,3.32,0
+Lejja,34,Female,Married,6.97,15,8,Primary,4.0,1.71,0
+Ede-Oballa,38,Female,Married,3.67,5,8,Tertiary,4.0,2.68,1
+Lejja,25,Male,Married,1.75,5,8,Primary,3.47,1.87,0
+Opi,52,Female,Divorced,1.63,5,5,Secondary,4.0,2.95,0
+Opi,34,Male,Separated,5.43,5,5,Tertiary,3.29,3.84,1
+Opi,35,Male,Married,7.67,15,5,Secondary,4.0,2.46,0
+Lejja,42,Female,Married,1.55,5,5,Secondary,2.93,2.85,0
+Nsukka Town,25,Female,Married,5.27,25,8,Tertiary,3.68,3.26,1
+Ede-Oballa,33,Male,Separated,8.06,15,8,Secondary,2.16,1.43,1
+Lejja,45,Female,Married,1.39,25,8,Primary,2.83,2.43,1
+Ede-Oballa,47,Male,Married,1.73,15,5,Secondary,3.71,3.01,0
+Lejja,58,Female,Separated,4.77,15,5,Primary,2.73,1.0,1
+Nsukka Town,44,Female,Single,5.88,15,2,Tertiary,3.68,2.14,0
+Lejja,48,Female,Married,1.94,5,8,Secondary,3.95,3.49,0
+Nsukka Town,53,Female,Married,5.51,5,5,Secondary,3.17,3.42,1
+Lejja,57,Male,Married,3.67,15,8,Secondary,2.92,3.01,1
+Opi,45,Female,Divorced,7.67,5,8,Secondary,3.19,3.34,1
+Lejja,57,Female,Married,5.31,5,8,Secondary,2.92,2.91,0
+Lejja,57,Female,Married,5.66,15,5,Primary,3.39,3.13,0
+Nsukka Town,55,Male,Married,3.26,5,5,Tertiary,3.51,2.56,1
+Nsukka Town,33,Male,Married,1.32,5,8,Secondary,3.28,2.85,0
+Lejja,55,Male,Married,3.84,15,8,Tertiary,4.0,2.36,0
+Nsukka Town,37,Male,Married,1.79,5,2,Secondary,3.05,3.59,0
+Lejja,48,Male,Divorced,5.29,25,8,Primary,4.0,3.76,0
+Opi,48,Male,Divorced,1.28,5,8,Secondary,2.88,3.67,0
+Nsukka Town,53,Female,Married,3.31,25,5,Tertiary,3.49,2.5,1
+Lejja,56,Male,Divorced,1.72,15,5,Secondary,4.0,2.15,0
+Opi,32,Female,Married,3.2,5,5,Primary,4.0,3.6,0
+Lejja,56,Female,Married,1.61,5,5,Tertiary,3.22,3.12,0
+Ede-Oballa,58,Female,Married,5.72,5,5,Secondary,3.76,2.98,1
+Ede-Oballa,32,Male,Divorced,5.47,5,8,Secondary,3.68,2.36,1
+Lejja,36,Male,Divorced,1.8,5,5,Secondary,3.15,3.05,1
+Nsukka Town,29,Female,Separated,5.41,45,8,Primary,3.79,2.06,1
+Ede-Oballa,57,Female,Divorced,5.44,5,8,Primary,4.0,3.18,0
+Lejja,44,Male,Single,3.21,15,5,Primary,3.71,3.67,0
+Opi,52,Female,Married,5.81,5,2,Tertiary,3.76,3.83,1
+Ede-Oballa,38,Female,Separated,3.27,35,8,Secondary,3.82,3.23,1
+Opi,58,Female,Married,1.6,5,8,Secondary,2.65,1.87,0
+Lejja,36,Male,Married,3.48,5,8,Tertiary,3.7,2.9,1
+Nsukka Town,58,Male,Married,1.18,5,2,Secondary,2.89,4.0,0
+Opi,32,Male,Married,5.32,5,5,Secondary,3.13,2.21,0
+Opi,46,Female,Married,7.91,15,2,Secondary,4.0,2.73,1
+Ede-Oballa,52,Male,Married,5.56,5,8,Secondary,3.31,3.69,0
+Lejja,58,Male,Married,5.2,5,8,Secondary,3.04,3.17,0
+Nsukka Town,56,Female,Married,5.59,5,8,Tertiary,4.0,4.0,0
+Ede-Oballa,29,Male,Separated,7.46,15,8,Tertiary,2.93,2.29,1
+Nsukka Town,35,Male,Married,2.54,5,5,Secondary,3.2,2.13,0
+Lejja,23,Male,Married,1.59,5,8,Secondary,4.0,3.57,0
+Opi,32,Male,Married,5.39,5,2,Tertiary,3.47,1.99,1
+Opi,44,Male,Married,3.93,5,8,Primary,2.59,2.64,1
+Lejja,47,Male,Married,2.95,5,8,Tertiary,3.75,2.73,1
+Lejja,53,Female,Divorced,1.53,25,8,Secondary,3.23,3.44,0
+Opi,57,Female,Married,6.1,5,5,Secondary,4.0,3.17,0
+Ede-Oballa,53,Male,Divorced,1.47,15,8,Tertiary,3.12,3.07,1
+Opi,55,Female,Divorced,0.98,5,8,Secondary,4.0,2.51,0
+Ede-Oballa,24,Male,Married,1.38,5,2,Secondary,4.0,3.56,0
+Opi,35,Female,Divorced,3.94,5,5,Tertiary,2.98,4.0,1
+Opi,45,Male,Married,5.61,5,8,Secondary,3.34,3.22,0
+Ede-Oballa,52,Female,Divorced,3.25,5,5,Secondary,3.66,2.83,0
+Nsukka Town,26,Male,Divorced,5.29,5,2,Secondary,2.98,1.93,1
+Lejja,47,Female,Divorced,5.33,5,2,Secondary,3.6,2.36,1
+Nsukka Town,48,Male,Married,3.61,35,2,Secondary,3.33,2.63,1
+Ede-Oballa,25,Female,Divorced,5.9,5,5,Primary,3.32,2.42,1
+Ede-Oballa,38,Male,Single,5.82,5,8,Secondary,3.48,2.76,1
+Lejja,58,Female,Married,5.64,5,5,Tertiary,3.49,3.93,0
+Ede-Oballa,48,Male,Divorced,1.1,5,8,Primary,3.54,3.58,0
+Lejja,34,Female,Divorced,1.1,15,5,Secondary,3.12,2.67,0
+Opi,57,Female,Married,7.66,5,5,Secondary,3.14,1.98,1
+Ede-Oballa,35,Female,Separated,5.1,15,5,Tertiary,3.38,3.64,1
+Opi,52,Male,Married,7.43,5,8,Secondary,3.43,2.74,1
+Ede-Oballa,33,Male,Married,7.59,5,8,Tertiary,3.21,1.65,1
+Ede-Oballa,46,Male,Married,1.16,25,8,Secondary,3.63,3.23,1
+Opi,33,Male,Married,5.19,5,2,Secondary,2.45,3.44,0
+Nsukka Town,35,Female,Divorced,3.47,15,5,Tertiary,3.05,1.19,1
+Ede-Oballa,57,Female,Married,5.65,5,2,Tertiary,3.3,2.23,0
+Lejja,33,Female,Married,1.82,25,8,Secondary,2.98,2.7,1
+Nsukka Town,35,Female,Married,3.68,5,2,Secondary,4.0,3.25,0
+Nsukka Town,33,Female,Married,5.52,5,8,Secondary,3.46,2.43,0
+Opi,45,Female,Divorced,5.28,15,8,Primary,3.55,2.23,1
+Lejja,53,Female,Separated,5.18,5,8,Tertiary,3.18,3.24,1
+Lejja,58,Male,Married,3.35,5,8,Tertiary,3.44,2.47,1
+Opi,32,Female,Married,3.62,45,2,Secondary,2.78,3.12,1
+Opi,38,Female,Married,7.6,5,8,Secondary,3.36,2.05,1
+Lejja,37,Male,Married,2.87,15,2,Secondary,2.93,1.89,1
+Ede-Oballa,47,Male,Married,3.26,15,8,Primary,3.3,3.26,0
+Ede-Oballa,57,Female,Married,5.86,15,8,Secondary,2.04,2.93,1
+Nsukka Town,43,Female,Married,3.52,15,2,Secondary,2.83,3.37,1
+Lejja,48,Female,Married,5.07,5,8,Secondary,4.0,2.42,1
+Lejja,36,Female,Married,4.21,5,2,Secondary,3.91,2.25,1
+Lejja,58,Male,Married,5.49,5,2,Tertiary,4.0,3.65,0
+Nsukka Town,48,Male,Divorced,7.62,15,8,Primary,4.0,1.78,1
+Ede-Oballa,36,Female,Divorced,7.62,15,5,Secondary,3.82,3.58,1
+Ede-Oballa,34,Female,Married,5.39,5,8,Secondary,3.2,3.63,0
+Lejja,32,Male,Divorced,3.28,5,8,Secondary,2.88,3.33,0
+Lejja,32,Female,Divorced,6.14,5,8,Secondary,4.0,2.32,0
+Opi,25,Male,Married,5.8,5,5,Secondary,3.49,2.24,1
+Lejja,37,Female,Married,5.75,15,2,Primary,4.0,2.63,0
+Lejja,45,Male,Married,5.67,5,8,Primary,3.25,1.93,0
+Nsukka Town,35,Male,Divorced,5.2,15,2,Tertiary,4.0,2.14,1
+Ede-Oballa,33,Male,Married,5.88,15,8,Secondary,3.36,3.19,1
+Opi,55,Male,Married,5.25,25,5,Secondary,4.0,3.19,1
+Opi,56,Female,Married,1.58,5,5,Secondary,4.0,2.09,0
+Lejja,48,Male,Married,3.01,25,8,Tertiary,2.89,3.21,1
+Nsukka Town,37,Male,Separated,4.89,15,8,Secondary,3.18,3.07,1
+Lejja,56,Female,Married,1.6,15,8,Tertiary,2.88,3.75,0
+Nsukka Town,38,Female,Divorced,5.26,5,8,Secondary,2.77,3.14,0
+Lejja,34,Male,Single,4.9,5,5,Secondary,3.82,3.46,0
+Opi,58,Male,Divorced,1.66,15,5,Secondary,3.34,3.08,1
+Opi,44,Male,Married,6.14,5,2,Secondary,3.48,3.41,1
+Nsukka Town,52,Female,Divorced,5.92,5,8,Secondary,3.76,1.93,0
+Lejja,44,Male,Married,5.42,5,5,Primary,2.43,2.69,1
+Lejja,42,Male,Married,3.5,5,8,Secondary,4.0,2.74,0
+Ede-Oballa,32,Male,Divorced,5.77,5,2,Secondary,3.26,2.61,1
+Lejja,38,Female,Divorced,3.84,5,8,Primary,3.74,3.06,0
+Nsukka Town,37,Male,Married,5.4,5,8,Secondary,3.79,3.18,1
+Ede-Oballa,33,Female,Married,1.51,25,8,Secondary,4.0,3.02,1
+Nsukka Town,57,Male,Divorced,5.59,35,2,Secondary,3.39,2.65,1
+Opi,32,Female,Divorced,5.67,5,8,Tertiary,2.28,2.29,1
+Ede-Oballa,43,Male,Married,5.46,5,5,Secondary,3.48,3.48,1
+Lejja,56,Male,Separated,3.46,5,5,Tertiary,3.56,3.0,1
+Opi,54,Male,Married,5.91,5,5,Tertiary,2.88,2.11,1
+Lejja,37,Female,Married,5.86,15,5,Primary,3.53,2.64,0
+Ede-Oballa,48,Female,Married,3.64,5,8,Tertiary,3.25,1.64,1
+Opi,52,Male,Single,8.02,5,5,Primary,2.71,2.79,1
+Opi,42,Male,Married,5.38,5,5,Secondary,3.82,2.64,0
+Ede-Oballa,58,Female,Married,7.99,5,8,Tertiary,3.14,2.4,1
+Lejja,55,Female,Married,7.66,15,8,Secondary,3.23,3.8,1
+Ede-Oballa,55,Male,Divorced,8.48,15,8,Secondary,3.2,2.02,1
+Opi,35,Male,Married,5.14,5,8,Secondary,4.0,3.23,0
+Opi,45,Female,Married,5.29,5,2,Primary,3.43,4.0,1
+Opi,36,Female,Single,1.63,25,8,Primary,3.49,3.47,0
+Nsukka Town,46,Female,Married,3.62,5,2,Primary,3.21,2.75,0
+Nsukka Town,53,Female,Married,6.09,15,5,Primary,3.7,2.03,1
+Lejja,46,Male,Married,3.3,25,2,Secondary,4.0,1.88,1
+Ede-Oballa,36,Male,Divorced,5.77,5,8,Secondary,3.81,2.5,0
+Opi,23,Male,Married,1.85,25,5,Secondary,3.83,2.32,1
+Nsukka Town,54,Male,Married,3.71,5,8,Secondary,3.78,2.3,0
+Nsukka Town,37,Male,Married,3.21,15,5,Primary,2.69,2.56,0
+Ede-Oballa,27,Male,Divorced,3.92,5,5,Secondary,2.97,2.7,0
+Ede-Oballa,32,Male,Divorced,1.87,5,5,Secondary,3.34,3.09,0
+Ede-Oballa,32,Female,Married,1.68,5,2,Tertiary,3.05,1.97,1
+Ede-Oballa,36,Male,Married,5.56,5,5,Secondary,2.86,2.33,1
+Opi,45,Male,Separated,3.57,5,8,Primary,2.42,2.67,0
+Opi,38,Female,Married,1.48,5,8,Tertiary,2.71,2.64,0
+Lejja,26,Female,Married,1.69,15,2,Tertiary,3.31,3.96,0
+Lejja,38,Female,Married,3.51,5,8,Secondary,3.41,2.92,0
+Nsukka Town,33,Female,Married,1.25,5,5,Secondary,3.01,1.72,0
+Lejja,26,Female,Married,5.19,45,2,Primary,3.49,3.04,0
+Nsukka Town,42,Male,Married,5.27,25,2,Secondary,3.21,3.12,1
+Nsukka Town,36,Male,Married,1.57,5,8,Tertiary,4.0,2.69,0
+Lejja,33,Female,Married,5.49,5,5,Secondary,3.36,1.98,1
+Ede-Oballa,35,Male,Divorced,1.56,15,8,Secondary,3.83,3.91,0
+Nsukka Town,34,Male,Married,3.65,15,5,Secondary,3.56,2.07,0
+Opi,24,Male,Married,7.31,5,8,Tertiary,2.68,3.2,1
+Lejja,32,Male,Divorced,3.94,15,5,Secondary,3.4,2.9,0
+Opi,55,Male,Married,5.42,5,8,Tertiary,2.77,3.16,1
+Opi,29,Male,Divorced,1.37,5,8,Secondary,3.39,3.88,0
+Nsukka Town,43,Female,Married,3.64,15,5,Secondary,3.04,3.14,0
+Lejja,44,Female,Divorced,2.95,15,2,Secondary,3.66,2.41,1
+Nsukka Town,33,Male,Married,3.26,15,8,Secondary,2.71,3.49,1
+Nsukka Town,37,Female,Married,7.79,5,8,Tertiary,3.46,2.36,1
+Ede-Oballa,54,Male,Married,0.98,5,8,Secondary,3.76,2.88,0
+Ede-Oballa,58,Female,Married,5.84,5,5,Secondary,3.95,1.93,0
+Opi,33,Female,Married,5.95,5,8,Secondary,3.03,2.1,1
+Ede-Oballa,32,Male,Divorced,5.39,5,5,Secondary,3.46,2.8,1
+Lejja,36,Female,Divorced,3.59,5,2,Secondary,3.55,3.01,0
+Lejja,46,Female,Married,3.84,5,8,Secondary,4.0,1.66,0
+Nsukka Town,48,Female,Divorced,3.36,15,8,Secondary,2.64,3.09,1
+Nsukka Town,38,Female,Divorced,5.76,5,8,Secondary,2.95,2.24,1
+Ede-Oballa,38,Female,Divorced,3.3,5,8,Secondary,4.0,3.6,0
+Nsukka Town,56,Male,Divorced,7.36,15,5,Primary,3.3,2.54,1
+Ede-Oballa,25,Female,Married,5.26,5,8,Secondary,2.41,2.04,1
+Opi,35,Female,Married,3.6,15,5,Secondary,3.13,2.82,0
+Nsukka Town,42,Female,Married,5.85,5,2,Secondary,1.93,2.17,0
+Nsukka Town,35,Male,Separated,3.44,5,5,Secondary,3.58,3.59,0
+Ede-Oballa,25,Female,Married,7.12,25,8,Secondary,3.9,2.77,1
+Nsukka Town,32,Male,Married,1.18,5,8,Tertiary,2.95,2.67,0
+Ede-Oballa,53,Female,Married,7.62,15,2,Secondary,3.19,3.15,1
+Opi,26,Male,Separated,6.05,15,8,Secondary,3.96,2.12,1
+Lejja,34,Female,Married,5.62,5,8,Secondary,2.49,1.93,1
+Lejja,29,Female,Divorced,3.38,15,8,Secondary,2.72,3.04,1
+Ede-Oballa,35,Male,Divorced,5.73,25,8,Secondary,3.32,2.06,1
+Nsukka Town,48,Male,Single,3.43,35,5,Secondary,3.04,2.05,1
+Lejja,36,Male,Married,5.39,5,8,Secondary,3.29,3.31,0
+Opi,42,Female,Divorced,1.21,5,8,Secondary,2.75,3.11,0
+Lejja,43,Female,Divorced,3.92,15,8,Secondary,3.57,1.96,1
+Lejja,56,Male,Married,2.74,5,8,Primary,3.37,2.37,0
+Nsukka Town,26,Male,Divorced,3.74,5,5,Secondary,3.75,2.18,1
+Ede-Oballa,54,Male,Married,3.36,5,2,Secondary,3.56,3.92,0
+Opi,45,Male,Married,5.38,5,8,Secondary,3.56,3.36,1
+Opi,38,Female,Married,2.01,5,2,Secondary,2.65,2.5,0
+Lejja,54,Female,Married,5.29,5,2,Tertiary,3.72,3.14,1
+Lejja,52,Male,Married,1.3,5,8,Secondary,3.27,1.89,0
+Ede-Oballa,34,Female,Married,5.46,5,8,Secondary,3.36,2.33,1
+Nsukka Town,58,Male,Married,5.62,25,8,Tertiary,4.0,2.84,1
+Nsukka Town,37,Female,Married,3.37,5,8,Secondary,3.05,3.06,0
+Ede-Oballa,47,Male,Married,5.03,5,8,Tertiary,4.0,2.71,1
+Ede-Oballa,58,Female,Married,7.24,5,8,Secondary,4.0,2.93,1
+Ede-Oballa,32,Female,Divorced,5.88,5,8,Secondary,3.86,2.82,1
+Ede-Oballa,53,Male,Divorced,3.52,35,2,Secondary,2.91,2.66,1
+Nsukka Town,32,Female,Married,3.64,25,8,Primary,2.25,2.58,1
+Nsukka Town,52,Female,Separated,5.42,5,2,Secondary,4.0,2.49,0
+Ede-Oballa,47,Male,Married,3.3,5,2,Secondary,3.51,2.92,1
+Opi,38,Male,Divorced,6.0,5,2,Secondary,3.04,3.04,0
+Ede-Oballa,33,Female,Married,3.44,5,8,Secondary,4.0,2.9,0
+Lejja,37,Male,Divorced,5.37,5,8,Primary,2.98,2.0,1
+Opi,35,Male,Single,1.83,5,8,Tertiary,3.22,2.12,1
+Opi,23,Male,Divorced,1.28,5,8,Secondary,3.74,3.03,0
+Nsukka Town,38,Female,Married,7.32,5,8,Tertiary,2.84,3.73,1
+Ede-Oballa,29,Male,Married,5.5,5,2,Secondary,3.39,2.87,1
+Ede-Oballa,35,Male,Married,5.5,5,8,Primary,4.0,2.5,0
+Lejja,56,Female,Divorced,7.58,5,8,Secondary,3.57,2.92,1
+Lejja,44,Male,Divorced,4.13,5,8,Secondary,4.0,2.03,1
+Nsukka Town,57,Female,Single,3.6,5,2,Primary,4.0,3.62,0
+Nsukka Town,35,Male,Married,0.79,5,2,Tertiary,3.45,2.89,0
+Lejja,58,Female,Married,3.6,5,8,Secondary,2.16,2.33,0
+Nsukka Town,42,Female,Married,1.51,5,5,Secondary,2.84,2.66,0
+Lejja,33,Male,Married,7.51,15,5,Secondary,3.87,2.43,1
+Opi,38,Female,Married,1.57,25,5,Secondary,2.6,3.62,1
+Lejja,44,Male,Married,1.49,5,2,Secondary,3.27,2.64,0
+Ede-Oballa,34,Male,Divorced,1.48,5,2,Tertiary,3.64,2.87,0
+Nsukka Town,47,Male,Married,1.68,15,8,Secondary,4.0,3.14,1
+Ede-Oballa,53,Female,Married,1.34,15,8,Primary,3.13,2.29,0
+Ede-Oballa,26,Male,Married,5.22,5,8,Primary,3.1,2.9,0
+Ede-Oballa,25,Male,Divorced,4.41,5,5,Secondary,3.42,2.95,1
+Lejja,53,Male,Divorced,5.29,5,5,Tertiary,3.64,1.76,1
+Ede-Oballa,48,Male,Married,7.53,5,5,Tertiary,3.37,2.93,1
+Ede-Oballa,33,Male,Married,5.05,5,5,Secondary,4.0,2.74,1
+Opi,52,Male,Married,5.53,5,2,Tertiary,3.01,2.85,1
+Nsukka Town,56,Male,Married,3.22,5,8,Secondary,3.52,2.79,0
+Ede-Oballa,48,Male,Married,1.37,5,8,Secondary,3.69,2.94,0
+Lejja,42,Female,Married,3.81,5,8,Secondary,3.23,3.64,1
+Opi,36,Male,Separated,7.64,15,5,Primary,3.91,2.0,1
+Nsukka Town,26,Female,Married,5.67,5,5,Secondary,3.53,2.55,0
+Opi,47,Male,Divorced,2.97,5,2,Secondary,3.88,3.2,0
+Nsukka Town,32,Male,Married,4.05,5,5,Secondary,3.56,3.08,1
+Opi,48,Male,Single,5.14,15,8,Tertiary,3.66,3.07,0
+Lejja,56,Male,Single,5.96,5,5,Tertiary,3.1,4.0,1
+Ede-Oballa,28,Male,Divorced,5.81,5,8,Secondary,3.1,3.17,1
+Nsukka Town,44,Female,Married,5.67,5,8,Secondary,4.0,3.51,0
+Nsukka Town,38,Male,Married,5.24,15,5,Secondary,3.8,2.57,1
+Ede-Oballa,56,Female,Divorced,5.55,15,2,Primary,2.89,2.12,1
+Opi,32,Female,Divorced,1.36,25,2,Secondary,3.55,2.57,0
+Ede-Oballa,48,Male,Married,1.51,15,2,Secondary,2.14,3.23,0
+Opi,47,Male,Married,7.43,5,8,Secondary,3.13,3.03,1
+Nsukka Town,34,Male,Married,4.89,5,8,Secondary,3.98,3.03,0
+Ede-Oballa,45,Male,Divorced,3.84,5,8,Primary,3.38,2.63,0
+Lejja,54,Male,Divorced,5.48,15,8,Secondary,3.51,2.53,1
+Ede-Oballa,45,Female,Married,1.35,15,5,Tertiary,1.79,2.65,1
+Opi,58,Female,Married,5.33,5,2,Primary,3.23,3.24,0
+Nsukka Town,58,Male,Married,1.61,25,5,Secondary,3.64,3.32,0
+Ede-Oballa,33,Female,Married,5.23,5,5,Secondary,3.71,2.12,0
+Lejja,48,Female,Married,2.82,5,8,Secondary,3.98,3.27,0
+Nsukka Town,26,Male,Divorced,3.62,5,8,Secondary,3.33,2.35,0
+Lejja,56,Female,Married,1.66,15,5,Primary,3.36,3.07,0
+Ede-Oballa,47,Female,Married,5.44,25,5,Secondary,2.72,2.65,1
+Lejja,35,Female,Married,1.16,5,2,Secondary,3.34,3.79,0
+Opi,35,Female,Married,1.53,25,8,Secondary,2.76,2.5,1
+Opi,55,Male,Married,5.06,25,2,Secondary,2.43,2.89,1
+Lejja,38,Male,Married,3.19,15,2,Secondary,2.85,3.16,0
+Nsukka Town,44,Female,Married,3.27,15,5,Secondary,4.0,2.2,0
+Opi,33,Male,Divorced,1.75,5,8,Secondary,3.3,2.72,0
+Lejja,54,Male,Married,5.39,15,8,Secondary,3.57,2.6,1
+Nsukka Town,33,Female,Married,3.37,15,8,Primary,3.17,2.44,0
+Nsukka Town,34,Male,Married,2.09,15,5,Secondary,2.47,2.48,1
+Lejja,52,Male,Divorced,3.61,5,2,Secondary,3.96,3.49,0
+Ede-Oballa,52,Female,Married,1.6,15,8,Primary,2.26,2.38,1
+Opi,37,Male,Divorced,3.39,25,5,Primary,3.14,3.14,0
+Opi,32,Male,Separated,1.32,5,2,Secondary,3.42,2.97,0
+Ede-Oballa,55,Female,Married,0.84,35,8,Secondary,3.58,1.86,0
+Opi,57,Male,Married,3.79,5,2,Tertiary,3.05,3.11,1
+Nsukka Town,37,Male,Divorced,5.63,5,2,Tertiary,2.44,1.85,1
+Ede-Oballa,45,Male,Married,1.45,5,8,Tertiary,3.01,3.18,0
+Opi,53,Female,Married,1.46,15,8,Secondary,3.04,2.44,0
+Ede-Oballa,58,Male,Married,7.72,5,5,Secondary,3.02,2.78,1
+Opi,57,Male,Married,7.03,5,5,Secondary,3.98,1.93,1
+Lejja,46,Male,Married,5.32,15,8,Secondary,2.78,2.85,1
+Ede-Oballa,32,Male,Married,1.16,5,2,Secondary,3.62,3.37,0
+Nsukka Town,52,Female,Married,4.03,5,2,Secondary,3.54,2.25,0
+Ede-Oballa,54,Male,Married,1.76,15,8,Primary,3.98,2.38,0
+Opi,53,Female,Married,0.84,15,8,Secondary,3.38,3.07,0
+Ede-Oballa,38,Male,Separated,3.05,15,8,Primary,3.89,3.08,0
+Nsukka Town,33,Male,Married,5.46,15,5,Primary,3.36,1.19,0
+Opi,53,Female,Married,3.36,45,2,Tertiary,3.69,4.0,1
+Nsukka Town,29,Male,Married,5.1,5,8,Primary,2.62,3.11,0
+Lejja,57,Male,Married,4.08,5,8,Secondary,2.0,3.22,1
+Lejja,33,Female,Married,3.59,5,2,Tertiary,3.66,2.68,0
+Opi,44,Male,Married,5.64,5,8,Secondary,3.69,1.56,1
+Nsukka Town,55,Female,Married,5.29,15,5,Secondary,3.71,3.21,1
+Nsukka Town,36,Female,Married,3.72,15,8,Secondary,3.16,2.4,0
+Ede-Oballa,38,Male,Married,5.39,5,8,Secondary,4.0,3.12,0
+Opi,48,Male,Married,3.41,5,5,Secondary,3.2,2.63,0
+Ede-Oballa,48,Male,Married,1.68,15,8,Tertiary,3.68,2.92,0
+Lejja,32,Male,Married,5.01,45,8,Secondary,3.78,2.27,1
+Nsukka Town,43,Male,Married,1.98,5,2,Tertiary,4.0,3.33,0
+Lejja,55,Female,Married,3.55,5,5,Tertiary,3.28,2.0,1
+Nsukka Town,32,Male,Married,3.88,5,8,Secondary,3.09,4.0,0
+Lejja,34,Female,Married,1.18,5,2,Secondary,2.63,4.0,0
+Ede-Oballa,33,Male,Married,1.22,5,5,Secondary,4.0,3.83,0
+Lejja,38,Male,Married,3.15,5,5,Secondary,3.68,3.6,0
+Opi,32,Male,Separated,7.58,15,8,Secondary,3.7,2.72,1
+Nsukka Town,33,Female,Married,5.52,5,5,Secondary,4.0,3.53,0
+Opi,43,Male,Married,3.36,5,8,Tertiary,3.63,2.71,1
+Nsukka Town,33,Male,Married,1.2,5,5,Secondary,2.73,1.76,0
+Nsukka Town,55,Female,Single,5.12,25,2,Secondary,3.34,3.75,0
+Nsukka Town,34,Female,Married,1.49,5,8,Secondary,2.91,3.5,0
+Opi,38,Male,Married,3.36,5,2,Secondary,3.23,2.75,1
+Lejja,53,Female,Single,5.29,5,2,Secondary,3.23,1.97,0
+Lejja,55,Male,Married,3.96,15,5,Tertiary,3.13,2.39,1
+Ede-Oballa,36,Male,Single,3.48,15,8,Secondary,2.68,1.59,1
+Lejja,36,Male,Married,1.88,5,5,Secondary,4.0,3.38,0
+Nsukka Town,37,Male,Married,1.34,5,2,Secondary,3.61,1.73,0
+Lejja,43,Male,Married,3.57,5,5,Secondary,3.33,2.96,0
+Ede-Oballa,35,Female,Married,5.48,15,5,Secondary,3.87,2.22,1
+Opi,37,Male,Separated,0.99,25,2,Tertiary,3.71,1.84,1
+Nsukka Town,29,Female,Married,5.93,5,8,Secondary,3.6,2.92,1
+Nsukka Town,46,Female,Single,5.46,5,2,Tertiary,3.83,2.55,1
+Lejja,56,Female,Married,1.72,15,5,Secondary,3.52,3.31,0
+Lejja,48,Female,Married,1.27,15,8,Secondary,3.82,1.95,0
+Opi,46,Female,Single,3.45,5,8,Secondary,3.86,2.28,0
+Ede-Oballa,38,Female,Married,5.24,5,5,Secondary,3.54,1.22,1
+Lejja,32,Male,Separated,3.87,5,5,Secondary,3.33,1.35,1
+Ede-Oballa,34,Male,Married,5.59,15,5,Secondary,4.0,3.94,1
+Nsukka Town,52,Male,Divorced,5.61,15,8,Tertiary,3.19,4.0,1
+Opi,52,Female,Married,5.91,15,5,Secondary,3.67,2.83,1
+Nsukka Town,55,Male,Married,7.85,15,5,Primary,3.68,2.23,1
+Nsukka Town,53,Female,Married,5.73,5,5,Secondary,3.11,2.58,1
+Nsukka Town,54,Male,Married,5.07,5,5,Secondary,3.01,3.34,1
+Ede-Oballa,55,Female,Married,5.29,5,2,Secondary,3.26,2.44,1
+Nsukka Town,36,Male,Married,5.2,15,2,Secondary,3.18,2.92,1
+Ede-Oballa,38,Male,Divorced,5.72,15,8,Secondary,2.65,2.76,1
+Lejja,37,Male,Married,7.55,5,8,Secondary,3.09,2.4,1
+Opi,44,Male,Divorced,3.08,5,8,Secondary,3.6,2.43,0
+Lejja,34,Male,Single,5.44,15,8,Secondary,4.0,2.96,1
+Ede-Oballa,57,Male,Married,3.05,15,5,Secondary,3.75,2.14,1
+Ede-Oballa,42,Male,Married,5.48,15,8,Secondary,2.02,3.06,1
+Nsukka Town,45,Male,Married,3.0,5,8,Tertiary,3.8,2.46,0
+Lejja,34,Male,Married,5.66,25,8,Secondary,3.14,2.85,1
+Lejja,33,Male,Married,5.61,15,8,Tertiary,3.7,3.67,1
+Nsukka Town,36,Male,Divorced,8.07,15,5,Primary,3.44,2.66,1
+Ede-Oballa,54,Male,Married,1.75,15,5,Secondary,3.34,3.37,0
+Nsukka Town,43,Male,Married,5.37,25,5,Secondary,3.39,1.61,1
+Nsukka Town,56,Male,Divorced,5.75,25,2,Secondary,3.44,2.46,1
+Opi,33,Male,Married,7.08,15,5,Secondary,4.0,2.79,1
+Ede-Oballa,36,Female,Married,7.21,5,2,Secondary,3.44,4.0,1
+Ede-Oballa,33,Female,Married,5.6,5,2,Secondary,4.0,1.5,0
+Lejja,55,Female,Divorced,4.85,15,8,Tertiary,3.97,2.71,1
+Opi,57,Male,Married,1.49,15,8,Secondary,3.82,3.72,0
+Ede-Oballa,33,Female,Married,7.19,5,8,Secondary,2.47,2.26,1
+Lejja,57,Male,Married,1.53,5,5,Secondary,4.0,2.63,0
+Ede-Oballa,37,Female,Married,5.18,25,8,Secondary,3.2,2.99,1
+Opi,58,Female,Married,5.63,25,8,Primary,3.84,2.89,1
+Ede-Oballa,33,Female,Married,3.51,25,8,Secondary,2.92,3.79,0
+Opi,37,Female,Single,1.92,5,8,Secondary,2.8,3.06,0
+Ede-Oballa,58,Male,Married,1.5,15,5,Secondary,4.0,3.63,0
+Ede-Oballa,37,Female,Divorced,5.27,15,5,Secondary,2.92,2.54,1
+Ede-Oballa,33,Female,Married,3.43,5,8,Secondary,4.0,2.29,0
+Nsukka Town,37,Male,Married,1.1,5,8,Secondary,3.52,2.62,0
+Ede-Oballa,32,Female,Married,5.62,45,5,Secondary,3.22,2.02,1
+Lejja,46,Male,Married,1.68,5,5,Secondary,3.43,3.08,0
+Opi,55,Female,Divorced,6.24,15,5,Tertiary,2.73,2.52,1
+Opi,55,Female,Single,3.31,15,5,Secondary,3.44,2.33,0
+Opi,35,Male,Divorced,1.42,15,8,Primary,2.85,3.09,1
+Nsukka Town,42,Female,Married,1.33,5,8,Tertiary,3.23,2.03,1
+Lejja,35,Male,Divorced,3.56,15,5,Secondary,3.96,3.27,0
+Nsukka Town,38,Female,Married,3.61,5,5,Secondary,3.59,2.46,0
+Lejja,35,Female,Separated,5.48,15,5,Secondary,2.63,3.52,1
+Nsukka Town,53,Female,Married,3.83,5,2,Tertiary,3.92,2.51,0
+Opi,58,Female,Married,3.31,15,8,Tertiary,3.45,3.18,1
+Opi,52,Male,Married,1.8,15,8,Secondary,3.15,2.89,0
+Nsukka Town,45,Male,Married,3.66,5,8,Secondary,3.86,3.25,0
+Nsukka Town,45,Male,Married,7.5,5,5,Secondary,3.36,2.84,1
+Nsukka Town,45,Male,Separated,1.41,15,8,Secondary,2.81,1.69,1
+Opi,48,Male,Divorced,8.23,5,8,Secondary,4.0,3.43,0
+Ede-Oballa,34,Male,Single,3.25,5,5,Primary,3.44,2.71,0
+Lejja,38,Male,Married,1.59,5,8,Primary,3.41,3.28,0
+Ede-Oballa,32,Male,Married,1.27,25,8,Primary,3.23,3.22,0
+Nsukka Town,57,Female,Married,2.04,5,8,Primary,4.0,2.27,0
+Ede-Oballa,46,Male,Married,5.77,5,2,Secondary,3.16,2.18,1
+Ede-Oballa,53,Female,Married,3.3,35,5,Tertiary,2.6,3.2,1
+Ede-Oballa,33,Male,Married,3.65,5,8,Secondary,3.08,2.57,1
+Opi,47,Male,Married,5.58,5,2,Tertiary,4.0,3.38,0
+Opi,36,Male,Married,5.35,5,5,Tertiary,3.91,2.65,1
+Nsukka Town,36,Male,Married,7.73,5,8,Secondary,3.31,3.44,1
+Lejja,23,Male,Married,7.62,5,2,Secondary,4.0,3.05,1
+Lejja,36,Male,Married,5.56,15,5,Tertiary,3.86,2.96,1
+Ede-Oballa,58,Male,Separated,5.49,5,8,Secondary,3.3,2.53,1
+Ede-Oballa,32,Male,Married,5.63,15,8,Secondary,3.36,2.92,1
+Lejja,45,Female,Divorced,3.57,5,8,Tertiary,3.63,3.55,0
+Nsukka Town,35,Male,Married,5.52,5,8,Secondary,2.99,2.73,1
+Opi,38,Female,Divorced,1.31,5,5,Secondary,3.45,3.12,0
+Nsukka Town,43,Male,Divorced,6.01,5,2,Tertiary,3.62,2.8,1
+Ede-Oballa,35,Female,Divorced,7.18,15,8,Secondary,2.52,2.85,1
+Ede-Oballa,57,Female,Married,1.63,5,5,Tertiary,3.35,3.89,0
+Nsukka Town,52,Female,Married,5.4,5,5,Primary,3.28,3.55,0
+Ede-Oballa,57,Female,Married,8.03,5,2,Primary,4.0,2.82,1
+Ede-Oballa,37,Male,Married,1.23,15,8,Secondary,2.44,2.91,1
+Lejja,37,Female,Married,3.28,5,2,Primary,3.24,2.31,1
+Nsukka Town,56,Male,Married,7.21,15,8,Tertiary,3.19,2.66,1
+Opi,37,Female,Married,7.6,5,5,Primary,3.98,2.97,1
+Ede-Oballa,28,Female,Married,1.09,5,8,Secondary,3.43,3.32,0
+Nsukka Town,38,Male,Married,3.36,15,5,Secondary,4.0,3.26,0
+Nsukka Town,54,Female,Married,4.85,5,2,Tertiary,3.81,2.05,1
+Nsukka Town,45,Male,Divorced,1.57,5,8,Secondary,3.22,3.41,0
+Nsukka Town,56,Female,Divorced,3.35,25,8,Primary,3.58,2.71,0
+Ede-Oballa,53,Female,Married,1.05,5,5,Primary,3.26,2.13,0
+Nsukka Town,37,Male,Married,1.83,5,5,Secondary,3.92,3.64,0
+Lejja,57,Female,Married,5.11,5,5,Tertiary,2.72,3.72,0
+Nsukka Town,36,Female,Married,5.74,5,5,Tertiary,3.0,2.94,1
+Opi,44,Male,Married,5.29,15,8,Secondary,3.7,3.23,1
+Nsukka Town,25,Male,Married,5.98,5,2,Secondary,4.0,3.27,0
+Opi,55,Male,Single,3.72,25,8,Primary,2.24,3.68,1
+Opi,36,Female,Married,1.2,15,2,Secondary,4.0,3.24,0
+Opi,28,Male,Divorced,1.22,25,8,Secondary,3.37,1.91,1
+Nsukka Town,36,Female,Married,1.68,15,5,Secondary,2.41,4.0,1
+Opi,38,Female,Married,3.42,25,5,Secondary,1.8,3.46,1
+Ede-Oballa,38,Male,Divorced,1.45,15,5,Tertiary,2.61,2.44,1
+Nsukka Town,46,Male,Married,1.88,5,8,Primary,3.44,2.1,0
+Opi,34,Female,Divorced,1.28,5,8,Secondary,3.41,3.1,0
+Lejja,56,Female,Married,5.53,15,8,Secondary,3.8,2.59,0
+Opi,34,Male,Married,5.79,5,5,Primary,3.15,2.98,0
+Nsukka Town,56,Male,Married,7.74,15,5,Secondary,2.84,3.25,1
+Nsukka Town,37,Male,Divorced,5.45,5,2,Secondary,3.22,2.4,1
+Nsukka Town,44,Female,Married,5.41,15,5,Primary,3.47,2.04,0
+Lejja,45,Male,Separated,0.98,5,8,Secondary,3.58,3.02,0
+Nsukka Town,32,Female,Divorced,5.18,25,8,Tertiary,3.02,2.42,1
+Lejja,57,Male,Divorced,1.6,5,8,Tertiary,3.95,2.86,0
+Opi,35,Female,Married,3.46,5,8,Secondary,3.11,1.9,1
+Opi,35,Male,Divorced,3.52,15,5,Secondary,2.97,2.61,0
+Ede-Oballa,45,Male,Separated,3.81,15,2,Primary,3.15,3.23,1
+Lejja,53,Female,Married,3.14,15,8,Secondary,4.0,3.16,0
+Ede-Oballa,27,Female,Married,5.43,25,2,Tertiary,3.38,2.26,1
+Ede-Oballa,37,Male,Married,5.56,5,2,Tertiary,3.07,2.01,1
+Lejja,54,Male,Married,5.29,15,8,Secondary,3.96,2.78,0
+Lejja,52,Male,Divorced,5.93,5,8,Secondary,4.0,3.13,0
+Ede-Oballa,54,Male,Married,3.77,5,8,Secondary,3.57,3.03,0
+Lejja,43,Male,Married,1.59,5,5,Secondary,4.0,2.44,0
+Opi,44,Female,Married,6.04,5,8,Tertiary,4.0,2.96,0
+Ede-Oballa,36,Male,Married,3.05,5,5,Secondary,3.12,3.75,0
+Lejja,52,Female,Married,1.5,15,5,Secondary,3.46,2.9,0
+Lejja,37,Male,Divorced,3.61,5,5,Secondary,2.74,1.71,1
+Opi,53,Male,Married,7.23,25,8,Primary,3.34,2.9,1
+Lejja,38,Female,Married,5.59,5,8,Secondary,3.11,4.0,0
+Opi,47,Male,Divorced,3.17,5,8,Tertiary,3.23,1.93,0
+Lejja,43,Female,Married,5.71,15,2,Primary,3.04,2.79,1
+Lejja,45,Male,Married,3.82,5,8,Secondary,3.29,2.62,0
+Lejja,52,Female,Married,3.58,5,5,Secondary,3.74,2.83,0
+Ede-Oballa,32,Female,Single,2.94,15,8,Secondary,3.38,2.9,1
+Opi,48,Female,Divorced,3.21,5,2,Primary,2.42,3.51,0
+Ede-Oballa,37,Male,Married,5.67,5,2,Secondary,3.04,2.83,1
+Lejja,33,Male,Married,1.51,15,8,Primary,2.61,3.6,0
+Nsukka Town,33,Male,Married,4.69,5,5,Secondary,3.58,2.69,0
+Nsukka Town,33,Female,Married,3.87,15,8,Tertiary,3.73,2.54,0
+Opi,34,Male,Married,5.54,15,2,Secondary,3.59,2.34,1
+Nsukka Town,44,Male,Separated,5.25,5,8,Tertiary,3.02,1.59,1
+Nsukka Town,44,Male,Divorced,5.8,5,2,Secondary,3.59,2.95,0
+Lejja,45,Male,Married,5.3,5,2,Secondary,3.19,4.0,0
+Nsukka Town,24,Male,Divorced,7.29,15,5,Secondary,2.82,3.07,1
+Lejja,38,Male,Single,3.61,5,5,Secondary,3.86,3.22,0
+Lejja,37,Male,Married,6.03,25,8,Secondary,3.9,2.5,1
+Opi,57,Female,Married,5.99,5,2,Secondary,3.97,2.61,1
+Nsukka Town,53,Male,Separated,1.61,15,2,Tertiary,3.12,3.41,0
+Nsukka Town,36,Male,Married,3.64,5,8,Secondary,4.0,4.0,0
+Lejja,47,Female,Divorced,3.74,5,5,Secondary,3.18,3.74,0
+Opi,33,Female,Married,3.12,5,8,Tertiary,3.81,3.29,1
+Ede-Oballa,37,Male,Married,3.69,5,8,Primary,3.17,2.79,0
+Nsukka Town,34,Female,Divorced,3.28,45,2,Tertiary,3.33,2.91,1
+Opi,37,Female,Married,5.6,5,8,Tertiary,2.12,2.28,1
+Opi,45,Male,Married,1.43,5,5,Tertiary,3.28,1.83,1
+Nsukka Town,57,Female,Married,5.65,5,5,Tertiary,3.5,2.04,1
+Opi,33,Female,Married,3.54,5,2,Secondary,3.22,2.8,0
+Ede-Oballa,44,Male,Married,4.58,25,8,Secondary,4.0,2.58,1
+Lejja,43,Male,Married,1.55,25,8,Secondary,2.81,1.81,1
+Ede-Oballa,53,Female,Married,3.69,25,8,Secondary,3.14,2.75,1
+Opi,44,Female,Married,1.63,5,8,Secondary,2.95,2.56,0
+Ede-Oballa,34,Male,Married,5.47,5,5,Secondary,3.14,2.01,1
+Ede-Oballa,42,Male,Divorced,3.99,15,8,Secondary,4.0,2.53,0
+Opi,36,Female,Married,7.59,5,8,Secondary,4.0,2.56,0
+Opi,55,Male,Married,3.63,15,8,Secondary,3.06,2.37,1
+Opi,37,Female,Married,5.81,5,8,Tertiary,3.05,3.37,1
+Nsukka Town,46,Male,Married,1.61,5,8,Secondary,2.81,1.53,1
+Nsukka Town,24,Female,Divorced,5.23,15,2,Secondary,4.0,1.48,1
+Ede-Oballa,32,Female,Married,2.77,5,8,Secondary,4.0,2.77,0
+Nsukka Town,54,Female,Married,3.36,35,8,Secondary,3.39,2.83,1
+Opi,45,Female,Single,1.73,5,8,Secondary,2.68,3.03,0
+Opi,33,Female,Divorced,1.39,5,5,Secondary,2.73,2.42,1
+Ede-Oballa,57,Female,Divorced,1.74,5,8,Primary,3.54,2.17,0
+Opi,56,Female,Divorced,7.54,5,5,Secondary,3.75,2.77,0
+Opi,37,Male,Separated,3.89,5,8,Secondary,2.31,2.48,1
+Opi,42,Female,Married,1.41,5,8,Secondary,3.27,3.78,1
+Ede-Oballa,47,Male,Married,7.64,15,2,Primary,4.0,2.56,1
+Opi,43,Female,Married,1.65,15,8,Secondary,3.33,2.74,1
+Nsukka Town,35,Female,Married,3.95,5,2,Primary,4.0,4.0,0
+Opi,35,Male,Married,4.99,5,8,Secondary,3.81,2.64,0
+Ede-Oballa,57,Male,Married,7.36,5,8,Secondary,2.85,3.13,1
+Nsukka Town,53,Male,Married,5.75,15,5,Secondary,3.29,3.19,1
+Nsukka Town,53,Female,Divorced,3.96,15,8,Primary,3.38,3.25,0
+Ede-Oballa,54,Male,Divorced,7.57,5,2,Tertiary,2.93,2.96,1
+Nsukka Town,54,Male,Married,1.41,5,8,Secondary,2.92,2.9,0
+Lejja,53,Female,Married,7.73,5,8,Secondary,4.0,2.84,1
+Opi,53,Female,Married,5.76,5,2,Secondary,2.91,2.4,0
+Lejja,43,Male,Married,7.39,5,8,Tertiary,4.0,2.98,1
+Nsukka Town,35,Male,Separated,1.6,35,8,Tertiary,3.21,4.0,0
+Nsukka Town,34,Female,Divorced,1.85,5,8,Secondary,3.44,3.56,0
+Nsukka Town,44,Female,Separated,6.07,5,8,Secondary,3.76,2.97,1
+Nsukka Town,37,Female,Divorced,3.72,5,8,Secondary,3.12,3.33,0
+Nsukka Town,33,Male,Single,3.51,5,8,Secondary,3.76,2.21,0
+Ede-Oballa,48,Male,Married,7.48,5,5,Secondary,2.32,2.6,1
+Lejja,37,Male,Married,5.67,5,5,Primary,3.69,3.39,0
+Opi,33,Female,Married,3.47,5,8,Tertiary,2.09,3.74,1
+Opi,54,Male,Married,3.56,15,2,Tertiary,3.33,2.27,1
+Ede-Oballa,53,Male,Married,1.18,5,8,Secondary,3.92,2.46,0
+Ede-Oballa,33,Female,Married,1.89,25,5,Tertiary,3.79,4.0,0
+Opi,25,Female,Single,1.16,5,8,Secondary,2.74,2.83,0
+Opi,32,Female,Married,5.37,5,8,Secondary,2.81,3.96,0
+Ede-Oballa,52,Male,Single,5.53,25,5,Tertiary,3.07,2.9,1
+Ede-Oballa,55,Male,Divorced,4.1,15,5,Secondary,3.55,2.93,1
+Ede-Oballa,36,Male,Married,3.37,5,5,Secondary,2.33,2.57,1
+Opi,54,Male,Divorced,5.3,15,8,Secondary,3.44,3.38,1
+Ede-Oballa,38,Male,Married,5.33,5,8,Primary,3.62,3.65,0
+Opi,34,Male,Married,6.0,5,5,Secondary,3.29,2.1,1
+Lejja,58,Female,Married,2.66,15,8,Secondary,3.74,2.54,0
+Lejja,33,Female,Separated,5.2,15,5,Secondary,3.57,3.36,0
+Opi,35,Female,Married,4.32,5,5,Primary,3.15,2.69,0
+Opi,37,Male,Married,3.68,15,5,Secondary,2.39,2.45,1
+Opi,42,Male,Divorced,5.17,5,2,Secondary,3.52,3.43,0
+Nsukka Town,58,Male,Married,3.49,5,8,Primary,2.93,3.49,0
+Nsukka Town,54,Male,Married,3.52,25,8,Secondary,3.13,2.48,1
+Nsukka Town,35,Male,Married,3.75,5,8,Secondary,3.71,2.91,0
+Opi,36,Male,Married,4.05,15,8,Secondary,4.0,1.98,0
+Lejja,56,Female,Married,3.62,15,5,Primary,3.43,2.19,0
+Ede-Oballa,32,Male,Married,5.34,5,5,Tertiary,3.75,2.85,1
+Opi,58,Female,Married,3.74,5,8,Secondary,2.66,2.79,1
+Ede-Oballa,46,Male,Married,1.29,35,8,Secondary,3.59,2.14,0
+Nsukka Town,38,Male,Married,5.19,15,8,Secondary,3.42,2.3,1
+Nsukka Town,55,Male,Married,2.97,15,8,Secondary,4.0,2.08,1
+Ede-Oballa,36,Male,Married,7.03,5,8,Secondary,3.15,3.07,1
+Nsukka Town,35,Male,Married,1.23,5,8,Secondary,3.32,1.49,0
+Ede-Oballa,48,Female,Married,5.15,5,8,Secondary,4.0,2.11,1
+Opi,47,Male,Married,3.59,5,8,Tertiary,3.4,1.56,1
+Ede-Oballa,48,Male,Married,5.14,5,5,Secondary,2.84,3.04,1
+Lejja,45,Female,Divorced,0.56,15,5,Tertiary,4.0,1.6,0
+Opi,57,Male,Separated,7.19,25,8,Secondary,2.86,2.79,1
+Opi,54,Female,Married,3.36,5,5,Tertiary,3.41,3.84,1
+Lejja,45,Male,Separated,5.32,5,8,Tertiary,3.64,3.86,1
+Nsukka Town,37,Female,Married,3.96,15,8,Secondary,3.6,1.6,1
+Nsukka Town,52,Male,Married,1.32,5,5,Secondary,3.35,2.96,0
+Ede-Oballa,56,Male,Divorced,3.76,25,5,Secondary,3.35,2.13,1
+Opi,32,Female,Divorced,1.49,5,8,Secondary,3.32,1.99,0
+Opi,36,Female,Divorced,3.49,5,8,Secondary,2.84,2.7,1
+Lejja,35,Male,Married,5.25,5,2,Tertiary,4.0,3.57,1
+Opi,26,Female,Divorced,3.48,25,8,Tertiary,3.33,3.16,1
+Nsukka Town,45,Male,Married,1.27,5,5,Secondary,3.78,2.31,0
+Nsukka Town,35,Male,Married,1.55,15,5,Secondary,3.27,3.23,0
+Nsukka Town,54,Male,Married,1.43,5,5,Secondary,3.25,1.31,0
+Opi,55,Female,Single,1.22,5,8,Secondary,3.2,2.28,0
+Lejja,55,Male,Married,5.8,25,8,Primary,2.6,2.23,1
+Nsukka Town,37,Female,Divorced,1.63,5,8,Secondary,3.36,2.82,0
+Lejja,35,Male,Married,5.37,5,2,Secondary,3.23,2.64,1
+Opi,56,Female,Divorced,1.54,5,8,Secondary,4.0,2.68,0
+Lejja,57,Female,Divorced,1.47,15,8,Secondary,2.79,2.66,0
+Lejja,48,Male,Divorced,5.24,5,5,Secondary,3.13,2.78,1
+Ede-Oballa,52,Male,Married,3.52,5,5,Primary,2.96,3.12,0
+Nsukka Town,36,Male,Married,3.31,35,5,Primary,4.0,2.87,0
+Ede-Oballa,53,Female,Married,7.22,15,8,Tertiary,2.97,2.59,1
+Ede-Oballa,33,Male,Married,7.01,15,5,Tertiary,3.76,3.03,1
+Nsukka Town,37,Female,Married,5.39,15,5,Secondary,3.98,3.31,1
+Opi,42,Male,Married,1.67,15,8,Secondary,3.37,2.41,0
+Lejja,37,Female,Married,5.29,5,8,Secondary,2.69,2.73,1
+Opi,28,Male,Married,8.26,5,8,Secondary,2.7,3.53,1
+Lejja,29,Male,Married,7.77,15,8,Secondary,3.92,2.05,1
+Ede-Oballa,36,Female,Separated,1.89,15,5,Primary,2.76,3.94,0
+Opi,58,Male,Married,3.74,25,8,Secondary,3.67,1.9,0
+Ede-Oballa,23,Female,Single,4.06,5,5,Secondary,3.51,2.55,1
+Opi,48,Male,Single,1.26,5,2,Secondary,3.66,2.15,0
+Nsukka Town,53,Male,Married,4.73,5,8,Secondary,3.71,4.0,0
+Nsukka Town,34,Female,Divorced,1.37,15,5,Secondary,2.94,2.44,1
+Lejja,32,Female,Married,3.67,5,2,Secondary,2.91,2.44,0
+Nsukka Town,54,Female,Divorced,1.55,15,8,Secondary,3.84,2.53,0
+Opi,57,Male,Married,3.58,15,5,Secondary,3.1,2.83,1
+Lejja,43,Male,Married,1.9,5,2,Secondary,1.94,2.56,0
+Ede-Oballa,57,Male,Married,3.61,5,8,Tertiary,3.81,2.68,0
+Lejja,36,Male,Married,1.74,15,8,Tertiary,2.88,1.0,1
+Opi,36,Male,Single,7.22,25,8,Primary,3.71,2.81,1
+Nsukka Town,58,Male,Married,1.17,5,2,Tertiary,4.0,2.78,0
+Ede-Oballa,35,Male,Divorced,3.98,5,8,Secondary,3.46,3.45,0
+Opi,54,Male,Single,1.53,5,8,Secondary,4.0,3.62,0
+Nsukka Town,48,Male,Divorced,1.31,5,2,Secondary,3.53,2.65,0
+Nsukka Town,55,Male,Married,1.31,5,5,Secondary,4.0,3.3,0
+Lejja,36,Female,Divorced,1.31,25,2,Primary,2.87,2.05,0
+Ede-Oballa,34,Female,Married,1.29,25,8,Tertiary,3.45,3.27,1
+Lejja,33,Male,Married,3.12,5,5,Secondary,3.82,2.4,0
+Nsukka Town,33,Female,Married,5.05,5,8,Secondary,3.35,2.0,1
+Nsukka Town,53,Female,Separated,1.44,5,8,Secondary,4.0,2.65,0
+Opi,33,Male,Married,3.32,15,5,Primary,3.21,3.68,0
+Ede-Oballa,37,Male,Married,5.83,5,8,Secondary,4.0,2.89,0
+Ede-Oballa,32,Male,Married,1.59,15,5,Secondary,4.0,3.74,0
+Lejja,36,Male,Married,3.58,5,2,Secondary,3.61,2.28,0
+Opi,58,Female,Married,1.28,15,8,Secondary,3.75,3.45,0
+Ede-Oballa,37,Female,Divorced,1.46,5,5,Secondary,4.0,2.35,0
+Opi,54,Male,Divorced,3.61,15,8,Secondary,2.8,2.92,0
+Opi,32,Female,Married,7.71,15,8,Tertiary,2.73,2.91,1
+Ede-Oballa,47,Male,Married,7.47,5,2,Primary,4.0,3.2,0
+Ede-Oballa,32,Female,Married,7.82,5,5,Secondary,3.6,2.93,1
+Lejja,36,Female,Married,3.5,15,5,Secondary,3.33,2.29,1
+Opi,56,Male,Married,1.74,15,8,Secondary,3.46,3.34,0
+Nsukka Town,53,Male,Divorced,3.35,5,8,Secondary,2.14,3.9,0
+Lejja,57,Female,Married,0.96,5,5,Secondary,3.35,2.39,0
+Lejja,33,Female,Married,1.58,5,8,Secondary,3.04,1.58,0
+Nsukka Town,33,Male,Married,1.72,15,8,Secondary,3.95,3.09,0
+Lejja,47,Male,Married,3.67,15,8,Primary,4.0,2.55,0
+Lejja,38,Male,Married,3.63,5,2,Secondary,3.77,2.68,0
+Lejja,53,Female,Separated,1.4,15,2,Primary,3.67,3.13,0
