@@ -1,9 +1,11 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
-import joblib
 import torch
 import torch.nn as nn
+from sklearn.preprocessing import StandardScaler, OneHotEncoder
+from sklearn.compose import ColumnTransformer
+from sklearn.ensemble import RandomForestClassifier
 
 st.set_page_config(page_title="Nsukka Tomato Climate Resilience & AI Eval", page_icon="🍅", layout="wide")
 
@@ -24,14 +26,23 @@ class TabularMLP(nn.Module):
 @st.cache_resource
 def load_assets():
     df = pd.read_csv("nsukka_tomato_survey.csv")
-    bundle = joblib.load("nsukka_rf_bundle.pkl")
-    preprocessor = bundle["preprocessor"]
-    rf_model = bundle["rf_model"]
+    X = df.drop(columns=["high_climate_adaptation"])
+    y = df["high_climate_adaptation"].values
 
-    sample_X = preprocessor.transform(df.drop(columns=["high_climate_adaptation"]).iloc[:1])
-    in_features = sample_X.toarray().shape[1] if hasattr(sample_X, "toarray") else sample_X.shape[1]
+    num_cols = ["age", "farm_size_ha", "experience_yrs", "household_size", "cultural_barrier_score", "extension_deficit_score"]
+    cat_cols = ["town", "gender", "marital_status", "education"]
 
-    pt_model = TabularMLP(in_features)
+    preprocessor = ColumnTransformer([
+        ("num", StandardScaler(), num_cols),
+        ("cat", OneHotEncoder(drop="first"), cat_cols)
+    ])
+    X_proc = preprocessor.fit_transform(X)
+    if hasattr(X_proc, "toarray"):
+        X_proc = X_proc.toarray()
+
+    rf_model = RandomForestClassifier(n_estimators=150, max_depth=6, random_state=42).fit(X_proc, y)
+
+    pt_model = TabularMLP(X_proc.shape[1])
     pt_model.load_state_dict(torch.load("nsukka_pytorch.pt", map_location="cpu"))
     pt_model.eval()
     return df, preprocessor, rf_model, pt_model
